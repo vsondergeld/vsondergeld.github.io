@@ -31,7 +31,11 @@ Hiring Lab Blog
 
 I regularly publish on the [Indeed Hiring Lab Blog](https://hiringlab.indeed.com/), using Indeed data to provide timely insights into labor market trends. In recent pieces, I have analyzed the [job market for entry-level jobs](https://hiringlab.indeed.com/de/blog/2026/09/23/berufseinstieg-stellenangebot-sinkt-ausbildungssystem-bietet-einen-anker/), which has shrunk substantially over the past years, as well as [labor demand of](https://hiringlab.indeed.com/de/blog/2026/06/10/stellenangebot-der-europaeischen-ruestungsindustrie-bleibt-hoch/) and jobseekers' interest in the European defense sector. Together with colleagues from DIW, I have also examined [gender differences in the AI transformation](https://hiringlab.indeed.com/de/blog/2026/04/21/frauen-und-maenner-in-der-ki-transformation-gleiches-potenzial-ungleiche-nutzung/), finding no clear link between an occupation's AI transformation potential and its share of women, but finding a gender gap in AI usage in Germany.
 
+My latest [Labor Market Trends Report 2027](https://hiringlab.indeed.com/de/blog/2026/12/09/indeed-arbeitsmarkt-trends-report-2027/) looks at the year ahead for Germany. Despite an improvement in the economic outlook, the job market is still waiting for a turnaround. Growth is concentrated in areas benefiting from public investment, such as construction. Meanwhile workers are increasingly worried about job security and the impacts of AI.
+
+{% comment %} Bring back after the next LMU:
 In my quarterly Labor Market Update, I zoom in on current developments within the German market. My latest [Q3 2026 update](https://hiringlab.indeed.com/de/blog/2026/10/29/arbeitsmarkt-update-q3-2026/) shows job postings in Germany falling by 1.1% quarter-on-quarter, with remote work declining overall and in most white-collar professions.
+{% endcomment %}
 <br><br>
 
 Data Publications
