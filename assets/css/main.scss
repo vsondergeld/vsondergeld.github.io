@@ -80,3 +80,32 @@ body {
 .masthead__inner-wrap {
   padding: 0.65em 1em !important;  // reduce top/bottom padding
 }
+
+/* ---- Design refresh ---- */
+
+/* Profile photo: round and never clipped */
+.author__avatar img {
+  width: 110px;
+  max-width: none;
+  height: auto;
+  border-radius: 50%;
+}
+@media screen and (min-width: 925px) {
+  .author__avatar img { width: 170px; max-width: 100%; }
+}
+
+/* One accent colour (deep teal) for links and headings */
+a,
+a:visited,
+.page__content a { color: #1f5f6b; }
+a:hover,
+.page__content a:hover { color: #123c44; }
+.page__title,
+.archive h1,
+.page__content h1,
+.page__content h2 { color: #1f5f6b; }
+.masthead__menu-item--lg > a { color: #1f5f6b; }
+
+/* Narrower text column for easier reading */
+.page__content,
+.archive > * { max-width: 44rem; }

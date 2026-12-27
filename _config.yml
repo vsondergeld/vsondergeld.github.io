@@ -21,7 +21,7 @@ repository               : "vsondergeld/vsondergeld.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Dr. Virginia Sondergeld, Indeed_copyright Indeed_vertikal_2.jpg"
+  avatar           : "profile-square.jpg"
   # name             : "Virginia Sondergeld"
   # pronouns         : "she/her"  
   bio              : ""
@@ -107,7 +107,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
